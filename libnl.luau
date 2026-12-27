@@ -949,24 +949,18 @@ NeverLose.Rounding = LPH_NO_VIRTUALIZE(function(num, numDecimalPlaces)
 	return math.floor(num * mult + 0.5) / mult;
 end);
 
-NeverLose.ProcessParams = LPH_NO_VIRTUALIZE(function(self, Params, Fixed)
-    Params = Params or {};
+NeverLose.ProcessParams = LPH_NO_VIRTUALIZE(function(self , Params , Fixed)
+	Params = Params or {};
 
-    local k = {};
+	local k = Params or {};
 
-    for i, v in next, Fixed do
-        k[i] = v;
-    end;
+	for i,v in next , Fixed do
+		k[i] = Params[i] or v;
+	end;
 
-    if typeof(Params) ~= "table" then
-        return k;
-    end;
+	table.clear(Fixed);
 
-    for i, v in next, Params do
-        k[i] = v;
-    end;
-
-    return k;
+	return k;
 end);
 
 NeverLose.EnabledBlur = false;
