@@ -5826,11 +5826,13 @@ function Window:SetAccount(Config)
         username = "Erestive User"
     end
 
+	Expirestext = "Never"
+	
     Config = NeverLose:ProcessParams(Config , {
         Profile = NeverLose.UserProfile,
         Username = username,
         Date = dateStr,
-        Expires = "Free",
+        Expires = "Expires: "..Expirestext,
     });
 
     AccountName.Text = Config.Username;
