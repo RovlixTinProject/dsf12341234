@@ -5825,9 +5825,9 @@ function Window:SetAccount(Config)
     if not username or username == "" then
         username = "Erestive User"
     end
-
-	Expirestext = "Never"
-	
+	if Expirestext == nil then
+		Expirestext = "???"
+	end
     Config = NeverLose:ProcessParams(Config , {
         Profile = NeverLose.UserProfile,
         Username = username,
