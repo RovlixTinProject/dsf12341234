@@ -3985,7 +3985,7 @@ function NeverLose:CreateWindow(Config)
 			})
 
 			NeverLose.PlayAnimate(ConfigIcon , SlowyTween , {
-				TextTransparency = 0.250
+				ImageTransparency = 0.250
 			})
 
 			NeverLose.PlayAnimate(LineFrame_4 , SlowyTween , {
@@ -4079,7 +4079,7 @@ function NeverLose:CreateWindow(Config)
 			})
 
 			NeverLose.PlayAnimate(ConfigIcon , SlowyTween , {
-				TextTransparency = 1
+				ImageTransparency = 1
 			})
 
 			NeverLose.PlayAnimate(LineFrame_4 , SlowyTween , {
