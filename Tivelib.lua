@@ -4402,7 +4402,7 @@ function NeverLose:CreateWindow(Config)
 	ConfigIcon.Position = UDim2.new(0, 2, 0.5, 0)
 	ConfigIcon.Size = UDim2.new(0, 25, 0, 25)
 	ConfigIcon.ZIndex = 9
-	ConfigIcon.Image = "rbxassetid://117146746198020"
+	ConfigIcon.Image = "rbxassetid://133285505315535"
 	ConfigIcon.ImageColor3 = Color3.fromRGB(223, 223, 223)
 
 	LineFrame_4.Name = NeverLose.RandomString();
