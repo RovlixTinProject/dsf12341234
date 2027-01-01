@@ -3863,7 +3863,7 @@ function NeverLose:CreateWindow(Config)
 	local ConfigFrame = Instance.new("Frame")
 	local UIStroke_2 = Instance.new("UIStroke")
 	local UICorner_5 = Instance.new("UICorner")
-	local ConfigIcon = Instance.new("TextLabel")
+	local ConfigIcon = Instance.new("ImageLabel")
 	local LineFrame_4 = Instance.new("Frame")
 	local ConfigName = Instance.new("TextLabel")
 	local ConfigBthIcon = Instance.new("TextLabel")
@@ -4402,12 +4402,8 @@ function NeverLose:CreateWindow(Config)
 	ConfigIcon.Position = UDim2.new(0, 2, 0.5, 0)
 	ConfigIcon.Size = UDim2.new(0, 25, 0, 25)
 	ConfigIcon.ZIndex = 9
-	ConfigIcon.FontFace = NeverLose.BuiltInBold
-	ConfigIcon.Text = "rbxassetid://133285505315535"
-	ConfigIcon.TextColor3 = Color3.fromRGB(223, 223, 223)
-	ConfigIcon.TextSize = 16.000
-	ConfigIcon.TextTransparency = 0.250
-	ConfigIcon.TextWrapped = true
+	ConfigIcon.Image = "rbxassetid://133285505315535"
+	ConfigIcon.ImageColor3 = Color3.fromRGB(223, 223, 223)
 
 	LineFrame_4.Name = NeverLose.RandomString();
 	LineFrame_4.Parent = ConfigFrame
@@ -5701,13 +5697,13 @@ function NeverLose:CreateWindow(Config)
 
 		NeverLose:AddSignal(hover_write.MouseEnter:Connect(LPH_NO_VIRTUALIZE(function()
 			NeverLose.PlayAnimate(ConfigIcon,SlowyTween,{
-				TextTransparency = 0.1
+				ImageTransparency = 0.1
 			})
 		end)));
 
 		NeverLose:AddSignal(hover_write.MouseLeave:Connect(LPH_NO_VIRTUALIZE(function()
 			NeverLose.PlayAnimate(ConfigIcon,SlowyTween,{
-				TextTransparency = 0.25
+				ImageTransparency = 0.25
 			})
 		end)));
 
