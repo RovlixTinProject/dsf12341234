@@ -562,7 +562,7 @@ NeverLose.LoadIcon = LPH_NO_VIRTUALIZE(function()
 		["pause-large"] = "pause-large",
 		["pause-small"] = "pause-small",
 		["pencil"] = "pencil",
-		["pencil-square"] = ""rbxassetid://133285505315535",
+		["pencil-square"] = "rbxassetid://133285505315535",
 		["person"] = "person",
 		["person-arrow-from-bottom-right"] = "person-arrow-from-bottom-right",
 		["person-check"] = "person-check",
@@ -4403,7 +4403,7 @@ function NeverLose:CreateWindow(Config)
 	ConfigIcon.Size = UDim2.new(0, 25, 0, 25)
 	ConfigIcon.ZIndex = 9
 	ConfigIcon.FontFace = NeverLose.BuiltInBold
-	ConfigIcon.Text = "pencil-square"
+	ConfigIcon.Text = "rbxassetid://133285505315535"
 	ConfigIcon.TextColor3 = Color3.fromRGB(223, 223, 223)
 	ConfigIcon.TextSize = 16.000
 	ConfigIcon.TextTransparency = 0.250
