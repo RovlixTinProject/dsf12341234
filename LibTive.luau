@@ -4403,7 +4403,7 @@ function NeverLose:CreateWindow(Config)
 	ConfigIcon.Size = UDim2.new(0, 25, 0, 25)
 	ConfigIcon.ZIndex = 9
 	if ConfigIconIdImageGlobal == nil then
-		ConfigIconIdImageGlobal = "rbxassetid://133285505315535"
+		ConfigIconIdImageGlobal = "rbxassetid://133606436567919"
 	end
 	ConfigIcon.Image = ConfigIconIdImageGlobal
 	ConfigIcon.ImageColor3 = Color3.fromRGB(223, 223, 223)
