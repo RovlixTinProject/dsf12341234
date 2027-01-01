@@ -189,7 +189,7 @@ NeverLose.Scales = {
 NeverLose.IconColor = Color3.fromRGB(255, 255, 255);
 NeverLose.ScreenGui = GlobalWindow;
 NeverLose.Flags = {};
-NeverLose.AccentColor = Color3.fromRGB(17, 19, 23);
+NeverLose.AccentColor = Color3.fromRGB(70, 73, 76);
 NeverLose.AccentColor2 = Color3.fromRGB(18, 18, 18);
 function NeverLose:SetAccentColor(color)
 	NeverLose.AccentColor = color;
@@ -205,7 +205,7 @@ function NeverLose:SetAccentColor(color)
 
 	NeverLose.AccentColor = color;
 end;
-NeverLose.MainColor = Color3.fromRGB(17, 19, 23);
+NeverLose.MainColor = Color3.fromRGB(70, 73, 76);
 NeverLose.RegisiteryColor = {};
 NeverLose.NameRegisitry = {};
 NeverLose.IsMosueOverOtherFrame = false;
